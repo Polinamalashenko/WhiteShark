@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /WhiteShark/css/
+Disallow: /WhiteShark/js/
+Disallow: /WhiteShark/images/
+Disallow: /WhiteShark/fonts/
+Allow: /
+
+Sitemap: https://polinamalashenko.github.io/WhiteShark/sitemap.xml
